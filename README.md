@@ -17,11 +17,30 @@ claude plugin marketplace add shubo-hu/attention-is-all-i-have
 claude plugin install attention-is-all-i-have@attention-is-all-i-have
 ```
 
+**Codex**
+
+```bash
+codex plugin marketplace add shubo-hu/attention-is-all-i-have
+codex plugin add attention-is-all-i-have@attention-is-all-i-have
+```
+
+**Antigravity**
+
+```bash
+npx skills add shubo-hu/attention-is-all-i-have -g -a antigravity
+```
+
 **Claude app**
 
 Download this repository, zip the folder `skills/attention-is-all-i-have`, and upload the ZIP as a custom skill. Anthropic's [help page](https://support.claude.com/en/articles/12512180-use-skills-in-claude) shows where.
 
 **Other agents**
+
+```bash
+npx skills add shubo-hu/attention-is-all-i-have
+```
+
+It lets you pick your tool. This command and the Antigravity one use Vercel's [skills](https://github.com/vercel-labs/skills) installer, which needs Node.js. You can also copy `skills/attention-is-all-i-have` by hand.
 
 The folder follows the open [Agent Skills](https://agentskills.io/specification) format, so tools that support it should be able to read it. I have only used it with Claude.
 

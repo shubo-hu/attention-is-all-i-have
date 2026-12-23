@@ -19,11 +19,30 @@ claude plugin marketplace add shubo-hu/attention-is-all-i-have
 claude plugin install attention-is-all-i-have@attention-is-all-i-have
 ```
 
+**Codex**
+
+```bash
+codex plugin marketplace add shubo-hu/attention-is-all-i-have
+codex plugin add attention-is-all-i-have@attention-is-all-i-have
+```
+
+**Antigravity**
+
+```bash
+npx skills add shubo-hu/attention-is-all-i-have -g -a antigravity
+```
+
 **Claude 应用**
 
 下载本仓库，把 `skills/attention-is-all-i-have` 文件夹压缩成 ZIP，再作为自定义 skill 上传。具体位置见 Anthropic 的[帮助页面](https://support.claude.com/en/articles/12512180-use-skills-in-claude)。
 
 **其他代理工具**
+
+```bash
+npx skills add shubo-hu/attention-is-all-i-have
+```
+
+装的时候可以选你用的工具。这条和 Antigravity 那条用的都是 Vercel 的 [skills](https://github.com/vercel-labs/skills) 安装器，需要先有 Node.js。也可以自己复制 `skills/attention-is-all-i-have` 文件夹。
 
 文件夹遵循开放的 [Agent Skills](https://agentskills.io/specification) 格式，支持这个格式的工具应该都能读取。我自己只在 Claude 里用过。
 

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "attention-is-all-i-have",
+  "version": "0.1.0",
+  "description": "A skill that keeps each formula, figure and explanation side by side.",
+  "author": {
+    "name": "Shubo Hu",
+    "url": "https://github.com/shubo-hu"
+  },
+  "homepage": "https://github.com/shubo-hu/attention-is-all-i-have",
+  "repository": "https://github.com/shubo-hu/attention-is-all-i-have",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Attention Is All I Have",
+        "shortDescription": "A skill that keeps each formula, figure and explanation side by side.",
+        "developerName": "Shubo Hu",
+        "category": "Productivity"
+      }
+    }
+  }
+}
