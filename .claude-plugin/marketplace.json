@@ -1,0 +1,14 @@
+{
+  "name": "attention-is-all-i-have",
+  "description": "A skill that keeps each formula, figure and explanation side by side.",
+  "owner": {
+    "name": "Shubo Hu"
+  },
+  "plugins": [
+    {
+      "name": "attention-is-all-i-have",
+      "source": "./",
+      "description": "A skill that keeps each formula, figure and explanation side by side."
+    }
+  ]
+}

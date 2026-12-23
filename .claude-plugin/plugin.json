@@ -1,0 +1,13 @@
+{
+  "name": "attention-is-all-i-have",
+  "displayName": "Attention Is All I Have",
+  "version": "0.1.0",
+  "description": "A skill that keeps each formula, figure and explanation side by side.",
+  "author": {
+    "name": "Shubo Hu",
+    "url": "https://github.com/shubo-hu"
+  },
+  "homepage": "https://github.com/shubo-hu/attention-is-all-i-have",
+  "repository": "https://github.com/shubo-hu/attention-is-all-i-have",
+  "license": "MIT"
+}
