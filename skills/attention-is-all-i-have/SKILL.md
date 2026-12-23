@@ -4,7 +4,7 @@ description: "Decides how a technical explanation is presented, so that the read
 license: MIT
 metadata:
   author: shubo-hu
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Presenting technical explanations
